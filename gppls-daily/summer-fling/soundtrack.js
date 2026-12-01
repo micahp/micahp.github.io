@@ -33,6 +33,7 @@ window.TRACKS = {
     whatDoYouSay: { day: 276, title: 'What Do You Say',                          match: ['what do you say'] },
     waitAround:   { day: 116, title: 'Wait Around',                              match: ['wait around'] },
     likeMe:       { day: 137, title: 'Like Me',                                  match: ['like me'] },
+    lifeMoves:    { day: 304, title: 'I Make Music As My Life Moves Along',      match: ['life moves along', 'i make music'] },
     spotted:      { day: 52, title: 'Spotted Freestyle',                        match: ['spotted'] },
     // The three beats: these three type beats are a guess, change `day` or pick others in the
     // Soundtrack panel.

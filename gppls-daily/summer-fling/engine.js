@@ -170,6 +170,7 @@
             case 'scroll': return `<i class="device"></i><i class="feed">${n(8, 'post')}</i>`;
             case 'party': return `${n(3, 'strobe')}${n(4, 'fogp')}<i class="pumpkin"></i>`;
             case 'cafeteria': return `<i class="belt"></i>${n(4, 'tray')}`;
+            case 'disco': return `${n(3, 'chan')}${n(14, 'dancer')}<i class="pier"></i>`;
             case 'wave': return n(32, 'bar');
             default: return '';
         }
@@ -196,6 +197,7 @@
             case 'cut': return `<p class="transition">${esc(b.text)}</p>`;
             case 'card': return `<div class="title-card"><h2>${esc(b.title)}</h2>${b.sub ? `<p>${esc(b.sub)}</p>` : ''}</div>`;
             case 'sms': return `<div class="sms ${b.dir === 'out' ? 'out' : 'in'}"><span class="sms-who">${esc(b.who)}</span><span class="sms-text">${esc(b.text)}</span></div>`;
+            case 'journal': return `<div class="journal"><p class="journal-date">${esc(b.date)}</p>${b.lines.map((l) => `<p>${esc(l)}</p>`).join('')}</div>`;
             case 'cue': return cueMarkup(b);
             case 'gif':
                 return `<figure class="gif">${b.file
