@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Fling 2 Summer Fling</title>
+    <meta name="description" content="A choose-your-own-adventure screenplay by geo ppls. Read it, press play when the script says, and decide what happens.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Title screen -->
+    <main id="titleScreen" class="title-screen">
+        <div class="title-inner">
+            <p class="kicker">geo ppls presents</p>
+            <h1>SUMMER FLING<br>2 SUMMER FLING</h1>
+            <p class="aka">aka The Love Lockdown Chronicles</p>
+            <p class="aka small">aka How To Not Be In A Relationship</p>
+            <div class="title-loop loop loop-wave" aria-hidden="true"></div>
+            <p class="howto">A screenplay you play. Read it. When the script says <span class="mini-cue">▶ PLAY</span>, press play.
+                When it asks what you do, you decide. Your choices change who stays, who goes, and which song you end on.</p>
+            <div class="title-actions">
+                <button id="beginBtn" class="continue" type="button">BEGIN</button>
+                <button id="newBtn" class="continue ghost" type="button" hidden>START A NEW ONE</button>
+            </div>
+            <label class="toggle"><input id="autoplay" type="checkbox"> Play music cues automatically</label>
+            <p class="title-meta"><span id="titleEndings"></span> ·
+                <button type="button" class="link soundtrack-btn">Soundtrack</button></p>
+        </div>
+    </main>
+
+    <!-- The screenplay -->
+    <div id="game" hidden>
+        <header class="topbar">
+            <button id="homeBtn" class="link" type="button">SF2SF</button>
+            <span id="actLabel" class="act-label"></span>
+            <span class="topbar-actions">
+                <button class="link soundtrack-btn" type="button">Soundtrack</button>
+                <button id="restartBtn" class="link" type="button">Restart</button>
+            </span>
+        </header>
+        <article id="script" class="script"></article>
+    </div>
+
+    <!-- Now playing -->
+    <div id="nowPlaying" class="now-playing" hidden>
+        <button id="npToggle" type="button" aria-label="Pause">❚❚</button>
+        <div class="np-main">
+            <div class="np-row"><span class="np-label">NOW PLAYING</span><span id="npTitle" class="np-title"></span><span id="npTime" class="np-time"></span></div>
+            <div id="npSeek" class="np-seek"><div id="npProgress" class="np-progress"></div></div>
+        </div>
+        <input id="npVolume" type="range" min="0" max="100" aria-label="Volume">
+    </div>
+
+    <!-- Soundtrack settings -->
+    <dialog id="soundtrack" class="soundtrack">
+        <h2>Soundtrack</h2>
+        <p id="libStatus" class="lib-status"></p>
+        <p class="hint">Each cue finds its song on the gppls-daily-api server by name. If one is wrong or missing, pick the right file. Your picks are saved in this browser.</p>
+        <div class="api-row">
+            <label for="apiInput">Server</label>
+            <input id="apiInput" type="url" spellcheck="false">
+            <button id="apiSave" class="continue small" type="button">Reload</button>
+        </div>
+        <div id="trackRows" class="track-rows"></div>
+        <p class="hint">Full playlists: <a href="https://soundcloud.com/geoppls/sets/summer-fling-2-summer-fling" target="_blank" rel="noopener">Season 1</a> ·
+            <a href="https://soundcloud.com/geoppls/sets/love-lockdown" target="_blank" rel="noopener">Deluxe</a></p>
+        <button id="closeSoundtrack" class="continue" type="button">DONE</button>
+    </dialog>
+
+    <script src="soundtrack.js"></script>
+    <script src="story.js"></script>
+    <script src="engine.js"></script>
+    <script>
+        // Title-screen waveform
+        document.querySelector('.title-loop').innerHTML =
+            Array.from({ length: 40 }, (_, i) => `<i class="bar" style="--i:${i}"></i>`).join('');
+    </script>
+</body>
+</html>
