@@ -202,7 +202,9 @@
             case 'gif':
                 return `<figure class="gif">${b.file
                     ? `<img src="gifs/${encodeURIComponent(b.file)}" alt="${esc(b.caption)}">`
-                    : `<div class="loop loop-${esc(b.style)}" aria-hidden="true">${loopMarkup(b.style)}</div>`}
+                    : window.PIX && window.PIX.has(b.style)
+                        ? `<canvas class="pix" data-scene="${esc(b.style)}" width="192" height="84" role="img" aria-label="${esc(b.caption)}"></canvas>`
+                        : `<div class="loop loop-${esc(b.style)}" aria-hidden="true">${loopMarkup(b.style)}</div>`}
                     <figcaption>${esc(b.caption)}</figcaption></figure>`;
             case 'when': return b.test(f) ? b.blocks.map((x) => blockMarkup(x, f)).join('') : '';
             default: return '';
@@ -268,6 +270,7 @@
         }
 
         script().appendChild(section);
+        if (window.PIX) window.PIX.mount(section);
         refreshCues();
         return section;
     }

@@ -246,6 +246,7 @@ a { color: var(--accent); }
 .gif figcaption { font-size: 13px; color: var(--ink-soft); font-style: italic; margin-top: 6px; text-align: center; }
 .gif figcaption::before { content: '[ '; } .gif figcaption::after { content: ' ]'; }
 
+.pix { display: block; width: 100%; aspect-ratio: 192 / 84; image-rendering: pixelated; image-rendering: crisp-edges; border-radius: 4px; background: #15121c; }
 .loop { position: relative; width: 100%; aspect-ratio: 16 / 7; overflow: hidden; border-radius: 4px; background: #191622; }
 .loop i { position: absolute; display: block; }
 .loop::after { /* film grain + vignette */

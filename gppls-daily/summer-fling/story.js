@@ -27,16 +27,19 @@
 // GEO's voice-over is written in the register of the 2016 journals: plain, first person,
 // thinking out loud, coaching himself, making lists, going off on tangents. He figures things
 // out while he talks and often doesn't act on them.
-// JOSIE is warm and direct. She doesn't do bits. She wants to stay close, believes they could
-// "grow together," and will back whatever he says he wants.
-// WREN is curious and earnest. She asks real questions, pushes him to say what he feels, has a
-// big circle of friends, and is generous until she isn't.
+// JOSIE grew up in California but went to high school in Killeen. Warm and direct, doesn't do
+// bits. A kid with a rough childhood: she reads into everything and is always worried she did
+// something wrong. She wants to stay close, believes they could "grow together," and will back
+// whatever he says he wants.
+// WREN is a designer. She sounds like a California girl but was never one of the mean ones.
+// INTJ: she plans things, asks real questions, pushes him to say what he feels, and is generous
+// until she isn't.
 //
 // What is true and what is made up: the shape of the summer, the 36 questions, the book, the
 // picnic, Whole Foods, the drive-in, the silent disco, the ball game, the Joshua Tree call, the
 // return offer, church, the brownies, ending the arrangement, telling Wren, the Halloween kiss,
-// the cafeteria and the playground come from the notes and journals. Dialogue is written.
-// JAY is invented. People are Josie and Wren.
+// the cafeteria and the playground come from the notes and journals. Daniel is a real coworker from
+// the journals. The rooftop party is invented. Dialogue is written.
 
 const slug = (t) => ({ t: 'slug', text: t });
 const act = (t) => ({ t: 'act', text: t });
@@ -73,14 +76,14 @@ window.STORY = {
     act: 'Cold Open',
     blocks: [
         slug(`INT. GEO'S APARTMENT - AUSTIN, TX - NIGHT`),
-        gif('boxes', `packing tape across a box. again. again.`),
-        act(`Boxes. A mattress with no sheets on it. A closet full of empty hangers.`),
-        act(`GEO, a college junior who makes a to-do list for everything and does about half of it, sits on a suitcase trying to make it close.`),
+        gif('boxes', `half-packed boxes. an air mattress. too tired to finish.`),
+        act(`Boxes everywhere. An air mattress with no sheets on it. A closet full of empty hangers.`),
+        act(`GEO, a college junior who makes a to-do list for everything and does about half of it, drops onto the air mattress. It sighs under him. So does he. His suitcase still won't close.`),
         act(`JOSIE sits on the counter with a pan of brownies she made for his trip. She's already eaten the corner piece.`),
         say('JOSIE', `I can't believe you're really going.`),
         say('GEO', `It's ten weeks. I'll be back before school starts.`),
         say('JOSIE', `Ten weeks is a long time.`),
-        act(`The zipper finally closes.`),
+        act(`He gets up, sits on the suitcase, and the zipper finally closes.`),
         act(`They've been "open" since the spring. They haven't really talked about what that means.`),
         say('JOSIE', `So... should I wait for you?`, `(not looking at him)`),
     ],
@@ -95,7 +98,8 @@ window.STORY = {
     blocks: [
         say('GEO', `Don't wait on me. I don't want you putting your whole summer on hold for me.`),
         say('JOSIE', `I wasn't putting it on hold. I just asked.`),
-        say('GEO', `I know. I just don't want to make you a promise I can't keep.`),
+        say('JOSIE', `Did I do something?`),
+        say('GEO', `No. You didn't do anything. I just don't want to make you a promise I can't keep.`),
         act(`She puts the foil back over the brownies and presses it down all the way around.`),
         say('JOSIE', `Okay. Still taking these, though.`),
         act(`She hands him the pan.`),
@@ -107,7 +111,7 @@ window.STORY = {
 'cold-open-open': {
     blocks: [
         say('GEO', `We stay open. Same as always. Nothing has to change.`),
-        say('JOSIE', `Okay. But you tell me things. That's the rule.`),
+        say('JOSIE', `Okay. But you tell me things. That's the rule. I don't want to be finding stuff out and wondering what I did.`),
         say('GEO', `Yeah. For sure.`),
         act(`He means it, the way you mean something you haven't been tested on yet.`),
         vo(`"Open" was the word we used so we didn't have to pick a better one.`),
@@ -180,10 +184,11 @@ window.STORY = {
             say('WREN', `Okay. Now you know me.`),
         ),
         say('WREN', `Murakami's my favorite. This one's just fun.`),
+        act(`She's a designer. She sounds like every California girl he's ever seen on TV, but she was never one of the mean ones. You can tell.`),
         act(`They talk until the party thins out, and then for a while after that.`),
         say('WREN', `What are you doing Saturday? I want to go wine tasting. And have a picnic. Get your own copy of the book.`),
         say('GEO', `For real?`),
-        say('WREN', `For real.`),
+        say('WREN', `For real. I already planned it. I don't really joke about plans.`),
     ],
     next: 'whole-foods',
 },
@@ -213,7 +218,7 @@ window.STORY = {
         act(`A blanket. Two copies of the same book. Sandwiches. A printout from the New York Times: THE 36 QUESTIONS THAT LEAD TO LOVE.`),
         say('WREN', `So there was this study. You ask each other 36 questions, they get more personal, and at the end you look each other in the eyes for four minutes.`),
         say('GEO', `And then what?`),
-        say('WREN', `And then supposedly you're in love. I don't know. Let's just do it.`),
+        say('WREN', `And then supposedly you're in love. It's literally a study. I want to see if it works.`),
         say('WREN', `"Given the choice of anyone in the world, whom would you want as a dinner guest?"`, `(reading)`),
         say('GEO', `Donald Glover.`),
         say('WREN', `Same, honestly.`),
@@ -321,7 +326,7 @@ window.STORY = {
     blocks: [
         card('ACT II', 'Can It Be More'),
         slug('INT. THE OFFICE - SAN FRANCISCO - DAY'),
-        gif('scroll', `a pull request. still waiting on review.`),
+        gif('office', `a desk, a monitor, a pull request still waiting on review.`),
         act(`Intern life. Free lunch. Tea time at three. A massive codebase that was here before him and will be here after.`),
         act(`His project is three pull requests that all depend on each other. The first one has been stuck for days. His dev app won't even run.`),
         act(`Return offers are coming. Nobody on the team talks about it. Everybody thinks about it.`),
@@ -375,45 +380,44 @@ window.STORY = {
 
 'jay-call': {
     blocks: [
-        slug(`INT. GEO'S SUBLET - CHINA BASIN - NIGHT`),
-        gif('phone', `a FaceTime ringing.`),
-        act(`GEO is lying on the floor. On FaceTime: JAY, his friend from back home.`),
-        say('JAY', `So what's up with the girl.`),
-        say('GEO', `Bro. She's so cool. We did these 36 questions, it's like a study, and then we went to a drive-in...`),
+        slug('INT. THE OFFICE - KITCHEN - TEA TIME'),
+        gif('tea', `two mugs. steam. a talk about design that turns into something else.`),
+        act(`Tea time. GEO and DANIEL, a coworker he talks design with every chance he gets, lean on the counter.`),
+        say('DANIEL', `So how's the designer?`),
+        say('GEO', `Man. She's so cool. We did these 36 questions, it's like a study, and then we went to a drive-in in San Jose...`),
         act(`He tells him all of it.`),
         when(f => f.toldEarly,
             say('GEO', `And I already told her about Josie.`),
-            say('JAY', `Wait, you told her? Already?`),
-            say('GEO', `It was one of the questions.`),
-            say('JAY', `And she was cool with it?`),
-            say('GEO', `She said thank you for telling me.`),
-            say('JAY', `Damn. Okay.`),
+            say('DANIEL', `Already? How'd that go?`),
+            say('GEO', `It was one of the questions. She said thank you for telling me.`),
+            say('DANIEL', `That's a good sign. Honestly.`),
         ),
         when(f => !f.toldEarly,
             say('GEO', `Should I tell her about Josie?`),
             when(f => f.saidNo,
-                say('JAY', `What is there to tell? You told Josie not to wait. You're single.`),
+                say('DANIEL', `What would you even tell her? You told Josie not to wait. You're single.`),
             ),
             when(f => f.saidOpen,
-                say('JAY', `You and Josie are open, right? So you're good. Don't make it a whole thing.`),
+                say('DANIEL', `You and Josie are open, right? Then there's nothing to tell yet. Don't make it a thing.`),
             ),
             when(f => f.saidYes,
-                say('JAY', `Hold on. Didn't you tell Josie to wait for you?`),
+                say('DANIEL', `Wait. You told Josie to wait for you?`),
                 say('GEO', `...`),
-                say('JAY', `Yeah, don't tell her. Not yet.`),
+                say('DANIEL', `Then no. Not yet. Figure out what you're doing first.`),
             ),
         ),
     ],
     choices: [
-        { if: f => f.toldEarly, label: `Hang up. Text Wren goodnight.`, to: 's-arrives' },
-        { if: f => !f.toldEarly, label: `Take Jay's advice. Say nothing.`, hint: `He's your boy. He wouldn't steer you wrong. Right?`, fx: { honest: -1 }, set: ['listenedJay'], to: 's-arrives' },
-        { if: f => !f.toldEarly, label: `Call Wren. Tell her tonight.`, hint: `Honesty is one of your three core values.`, fx: { honest: 2, trust: 1 }, set: ['toldEarly'], to: 'tell-k-night' },
+        { if: f => f.toldEarly, label: `Finish your tea. Text Wren.`, to: 's-arrives' },
+        { if: f => !f.toldEarly, label: `Take Daniel's advice. Say nothing.`, hint: `He's usually right about design. Maybe he's right about this.`, fx: { honest: -1 }, set: ['listenedJay'], to: 's-arrives' },
+        { if: f => !f.toldEarly, label: `Call Wren tonight. Tell her.`, hint: `Honesty is one of your three core values.`, fx: { honest: 2, trust: 1 }, set: ['toldEarly'], to: 'tell-k-night' },
     ],
 },
 
 'tell-k-night': {
     blocks: [
-        slug(`INT. GEO'S SUBLET - LATER`),
+        slug(`INT. GEO'S SUBLET - THAT NIGHT`),
+        gif('phone', `on the floor of the sublet. no couch. phone glow.`),
         sms('GEO', `can i call you? it's not bad, i just want to tell you something`, 'out'),
         sms('WREN', `ok now i'm nervous`),
         act(`He calls. He tells her about Josie.`),
@@ -437,10 +441,10 @@ window.STORY = {
         when(f => f.saidNo, say('JOSIE', `I know you said don't wait. I didn't wait. I visited.`)),
         when(f => f.saidYes, say('JOSIE', `I got tired of waiting.`)),
         when(f => f.saidOpen, say('JOSIE', `We're open, right? So I came to see you.`)),
-        say('JOSIE', `Are you happy to see me?`),
+        say('JOSIE', `Are you happy to see me? You look weird. Should I not have come?`),
         act(`She hugs him. His phone buzzes in his pocket against her.`),
         sms('WREN', `dolores tonight? i'm bringing the miracle berries`),
-        act(`He turns it face down. Josie notices.`),
+        act(`He turns it face down. Josie notices. Josie notices everything.`),
     ],
     choices: [
         { label: `Tell Wren a "friend from home" is in town.`, hint: `Half true. Which means half not.`, set: ['halfTruth'], to: 's-night' },
@@ -494,6 +498,8 @@ window.STORY = {
             say('GEO', `I've been seeing somebody out here.`),
             act(`Josie's smile stays a second after the rest of her stops.`),
             say('JOSIE', `Okay.`),
+            say('JOSIE', `Was it because of something I did?`),
+            say('GEO', `No. It's not you.`),
             say('JOSIE', `I already bought my ticket, so you still have to show me around.`),
         ),
         slug('MONTAGE - SAN FRANCISCO - THE WEEKEND'),
@@ -546,7 +552,7 @@ window.STORY = {
 'the-call': {
     blocks: [
         act(`He pulls over. Hazards on. Gets out of the car.`),
-        gif('phone', `a phone on a car roof. the desert at dusk.`),
+        gif('roadside', `hazards blinking on the shoulder of the I-10. wind turbines.`),
         say('GEO', `I'm on my way to Joshua Tree. With Josie. For the Gambino show. I should have told you before I left.`),
         say('WREN', `You're with her right now?`, `(V.O.)`),
         act(`Through the windshield, Josie gives a small wave.`),
@@ -627,34 +633,33 @@ window.STORY = {
 
 'palo-alto': {
     blocks: [
-        slug(`INT. WREN'S FAMILY HOME - PALO ALTO - EVENING`),
+        slug(`EXT. WREN'S FAMILY'S STREET - PALO ALTO - A SUNNY DAY`),
         cue('sweepYou'),
-        gif('dinner', `a dinner table under a warm lamp. too many dishes.`),
-        act(`He meets her family. There's too much food. Her little brother asks him if he's famous.`),
-        when(f => f.forgiven, act(`Under the table, Wren squeezes his hand. "You're on probation," she whispers. She's half joking.`)),
-        say('DAD', `So what are you two?`),
-        act(`Everybody stops eating. Including Wren.`),
+        gif('paloalto', `a sunny street in palo alto. small houses. big trees.`),
+        act(`Sun everywhere. Lemon trees. Bikes in driveways. The houses are smaller than he expected. He grew up in a 2,000 square foot house in Texas. Theirs is smaller.`),
+        when(f => f.forgiven, act(`Wren squeezes his hand on the walk up. "You're on probation," she says. She's half joking.`)),
+        vo(`This is surreal. I'm living that Cali life I dreamed about growing up.`),
+        slug(`INT. WREN'S FAMILY HOME - AFTERNOON`),
+        act(`Her family is warm with him. Lunch. Questions about school.`),
+        act(`At some point they say something about giving him a second chance. Later he won't remember what it was about. Just that they said it, and that the sun was out.`),
     ],
     choices: [
-        { label: `"We're figuring it out."`, hint: `True. Safe. Kind of a dodge.`, to: 'goodbye-k' },
-        { label: `"She's my girl."`, hint: `Say it in front of her dad. Mean it.`, fx: { open: 1, trust: 1 }, set: ['claimedK'], to: 'goodbye-k' },
-        { label: `Make a joke. British accent.`, hint: `When in doubt, do a bit.`, fx: { open: -1 }, set: ['dinnerBit'], to: 'goodbye-k' },
+        { label: `Thank them. Mean it.`, hint: `Say it in front of her family.`, fx: { open: 1, trust: 1 }, set: ['claimedK'], to: 'goodbye-k' },
+        { label: `Laugh it off.`, hint: `When in doubt, do a bit.`, fx: { open: -1 }, set: ['dinnerBit'], to: 'goodbye-k' },
+        { label: `Just take it all in.`, hint: `The sun, the street, all of it.`, to: 'goodbye-k' },
     ],
 },
 
 'goodbye-k': {
     blocks: [
         when(f => f.claimedK,
-            act(`Wren looks at him like he just said something she didn't know he could say. Her dad nods. Her mom gives him more food.`),
+            act(`He thanks them. Not the polite kind. Wren looks at him like he just said something she didn't know he could say.`),
         ),
-        when(f => f.dinnerBit && f.accent,
-            act(`Her dad doesn't laugh. Wren does. She always laughs at the accent.`),
-        ),
-        when(f => f.dinnerBit && !f.accent,
-            act(`Nobody laughs. Her little brother asks what's wrong with his voice.`),
+        when(f => f.dinnerBit,
+            act(`He makes a joke. It lands okay. Wren gives him a look that says she noticed he dodged.`),
         ),
         slug('EXT. THE PLAYGROUND - CHINA BASIN - LAST NIGHT OF SUMMER'),
-        gif('playground', `the giant slide at night. one swing still moving.`),
+        gif('slide-night', `two people on a slide built for one.`),
         act(`The giant slide from the first day. It's 11 PM. They're the only ones here.`),
         say('WREN', `So what happens when you go back?`),
         say('GEO', `Long distance, I guess.`),
@@ -684,7 +689,8 @@ window.STORY = {
 'return-offer': {
     blocks: [
         slug('INT. CONFERENCE ROOM - LAST WEEK OF THE INTERNSHIP - DAY'),
-        act(`His mentor. His manager. A folder.`),
+        act(`Just him and his mentor.`),
+        act(`His mentor tells him.`),
         say('MENTOR', `We've really enjoyed having you this summer. You grew a lot.`),
         say('MENTOR', `We're not able to extend a full-time offer right now.`),
         act(`He nods. He keeps nodding.`),
@@ -749,11 +755,12 @@ window.STORY = {
             act(`He and Wren FaceTime every night. An hour at first. Then forty minutes. Then "can we do tomorrow, I'm so tired."`),
             when(f => f.claimedK, act(`She still calls him "my guy" when her roommate walks in. He holds on to that.`)),
         ),
+        when(f => !f.kDone, act(`Wren plans their calls like meetings. Times blocked out. A shared doc of books to read. It's how she shows she cares.`)),
         act(`Late one night, a little too much prosecco, he texts Josie even though he knows she's asleep. He refuses to call her.`),
         vo(`Stay strong man. Remember running for 30 minutes straight whenever you want to give up.`),
         slug('EXT. CHURCH PARKING LOT - SUNDAY'),
         act(`Josie is waiting by his car after church.`),
-        say('JOSIE', `I made brownies. Can I come over?`),
+        say('JOSIE', `I made brownies. Can I come over? Or is that weird now. Tell me if it's weird.`),
     ],
     next: 'austin-s',
 },
@@ -782,6 +789,8 @@ window.STORY = {
             say('JOSIE', `I think we could grow together.`),
             say('GEO', `I know you do.`),
             act(`She nods. She looks at the brownies in her lap.`),
+            say('JOSIE', `Was it something I did?`),
+            say('GEO', `No. I promise. It's me.`),
             say('JOSIE', `Okay. Can I still make you brownies sometimes?`),
             say('GEO', `Yeah. Of course.`),
         ),
@@ -801,7 +810,7 @@ window.STORY = {
 'tell-wren': {
     blocks: [
         slug(`INT. GEO'S APARTMENT - AUSTIN - NIGHT`),
-        gif('phone', `a FaceTime, connecting.`),
+        gif('phone', `on his floor in Austin. a FaceTime, connecting.`),
         act(`Wren on FaceTime, two hours behind, still in her work clothes.`),
         vo(`She doesn't know about after. After Josie and I ended the open thing, we were still friends with benefits. Wren has no idea.`),
     ],
@@ -832,7 +841,7 @@ window.STORY = {
 'the-get-down': {
     blocks: [
         slug(`INT. GEO'S APARTMENT - AUSTIN - A WEEKEND IN OCTOBER`),
-        gif('wave', `a notebook filling up with rhymes.`),
+        gif('notebook', `late night. laptop glow. a notebook filling up with rhymes.`),
         act(`He's been fighting his vices all day. He smoked three times. He still feels like he won: he outlined his paper, worked on an iOS app and a website, and did all of it high.`),
         act(`On the laptop, The Get Down. A kid who flows all day, every day, whatever he's doing.`),
         journal('10/2/16',
@@ -1058,7 +1067,7 @@ window.STORY = {
         gif('wave', `the last beat.`),
         cue('inst29', `Over the credits.`),
         act(`Written and scored by geo ppls. Every song here is a true story. The character is just a little more animated than me.`),
-        act(`Based on a true summer. Names have been changed, and Jay is made up.`),
+        act(`Based on a true summer. Some names have been changed.`),
     ],
     credits: true,
 },
