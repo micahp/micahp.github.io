@@ -125,6 +125,10 @@ a { color: var(--accent); }
 
 .slug { font-weight: 700; text-transform: uppercase; margin: 32px 0 12px; }
 .action { margin: 0 0 14px; text-wrap: pretty; }
+/* Book-style narration between the screenplay parts */
+.prose { font-family: 'Literata', Georgia, 'Iowan Old Style', serif; font-size: 1.06em; line-height: 1.75; margin: 0 0 1em; text-wrap: pretty; hyphens: auto; }
+.prose + .prose { text-indent: 1.6em; margin-top: -0.4em; }
+.section-break { text-align: center; letter-spacing: .6em; margin: 28px 0; color: var(--ink-soft); }
 .dialogue { margin: 18px auto 18px; max-width: 30em; padding-left: clamp(0px, 8%, 72px); padding-right: clamp(0px, 6%, 48px); }
 .who { margin: 0; padding-left: clamp(0px, 24%, 140px); text-transform: uppercase; }
 .paren { margin: 0; padding-left: clamp(0px, 14%, 80px); color: var(--ink-soft); }

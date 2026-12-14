@@ -4,7 +4,7 @@
     const ENDINGS = window.ENDINGS;
     const FIRST_SCENE = 'cold-open';
     const LIVE_API = 'https://gppls-daily-api.innovativehype.xyz';
-    const SAVE_KEY = 'sf2sf.save.v1';
+    const SAVE_KEY = 'sf2sf.save.v2';
     const PREFS_KEY = 'sf2sf.prefs.v1';
     const ENDINGS_KEY = 'sf2sf.endings.v1';
 
@@ -193,6 +193,8 @@
         switch (b.t) {
             case 'slug': return `<p class="slug">${esc(b.text)}</p>`;
             case 'act': return `<p class="action">${esc(b.text)}</p>`;
+            case 'prose': return `<p class="prose">${esc(b.text)}</p>`;
+            case 'break': return '<p class="section-break">* * *</p>';
             case 'say': return `<div class="dialogue"><p class="who">${esc(b.who)}</p>${b.paren ? `<p class="paren">${esc(b.paren)}</p>` : ''}<p class="line">${esc(b.text)}</p></div>`;
             case 'cut': return `<p class="transition">${esc(b.text)}</p>`;
             case 'card': return `<div class="title-card"><h2>${esc(b.title)}</h2>${b.sub ? `<p>${esc(b.sub)}</p>` : ''}</div>`;

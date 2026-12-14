@@ -1176,6 +1176,131 @@
             }
         } },
 
+        // Pinterest. The stairs after the all hands, everybody going back up at once.
+        stairs(t) {
+            R(0, 0, W, H, '#e6dfd2');
+            for (let x = 0; x < W; x += 24) R(x, 0, 1, H, '#dbd3c4');
+            // big window, top left
+            R(6, 4, 54, 28, '#8f8a80'); R(7, 5, 52, 26, '#bcd8ea'); D(7, 5, 52, 8, '#d3e6f2');
+            const r0 = rng(33);
+            for (let x = 7; x < 59; x += 5) { const h = 3 + Math.floor(r0() * 10); R(x, 31 - h, 4, h, '#93abc0'); }
+            R(32, 5, 1, 26, '#8f8a80');
+            // the staircase: 8 wide, 3 tall steps going up and to the right
+            const step = (i) => ({ x: 8 + i * 8, y: 80 - i * 3 });
+            for (let i = 0; i < 22; i++) {
+                const { x, y } = step(i);
+                R(x, y, 9, H - y, '#b3916a');
+                R(x, y, 9, 1, '#d4b48a');
+                R(x, y + 1, 9, 1, '#8f7050');
+            }
+            // railing
+            line(8, 58, 184, -8, '#3b3f52'); line(8, 59, 184, -7, '#3b3f52');
+            for (let i = 0; i < 22; i += 3) { const { x, y } = step(i); R(x + 4, y - 21, 1, 21, '#3b3f52'); }
+            // everybody else streaming up
+            const r = rng(8);
+            for (let k = 0; k < 9; k++) {
+                const sp = 1.2 + r() * 0.6, off = r() * 22;
+                const f = (t * sp + off) % 22;
+                const i = Math.floor(f), { x, y } = step(i);
+                if (i > 6 && i < 13) continue;
+                mini(x + 2, y - 12, SHIRTS[k % SHIRTS.length], SKINS[(k + 2) % SKINS.length]);
+            }
+            // the two of them, stopped on the stairs, talking
+            const a = step(8), b = step(10);
+            const bob = Math.floor(t * 2) % 2;
+            put('geo', 'side', a.x + 4, a.y);
+            put('wren', 'side', b.x + 4, b.y + (bob ? 0 : -1), { flip: true });
+            const ph = Math.floor(t / 2) % 4;
+            if (ph === 0) bubble(a.x - 18, a.y - 40, 'FLOWS?', { tail: 'right' });
+            if (ph === 1) bubble(b.x + 8, b.y - 40, 'NOTES.', {});
+            if (ph === 3) bubble(b.x + 8, b.y - 40, '', { heart: true, w: 9 });
+        },
+
+        // The red chairs. Mornings before the floor fills up. Same book, two copies. (2x close-up)
+        redchairs: { zoom: 2, draw(t) {
+            R(0, 0, W, 32, '#efe8da');
+            // window with morning light
+            R(30, 2, 36, 22, '#9a9284'); R(31, 3, 34, 20, '#f6dca6'); D(31, 3, 34, 7, '#fbead0');
+            R(48, 3, 1, 20, '#9a9284'); R(31, 13, 34, 1, '#9a9284');
+            for (let k = 0; k < 4; k++) D(26 + k * 2, 24 + k * 2, 44 - k * 4, 2, 'rgba(255,226,160,.35)');
+            R(0, 32, W, 10, '#b4aa98'); for (let x = 0; x < W; x += 9) R(x, 32, 1, 10, '#a69d8c');
+            // a plant
+            R(84, 22, 6, 10, '#c4643f'); R(84, 22, 6, 1, '#d97c55');
+            for (let k = 0; k < 5; k++) line(87, 22, 81 + k * 3, 10 + (k % 2) * 3, '#5a8a4d');
+            // two red chairs, facing each other a little
+            const chair = (x, flip) => {
+                const bx = flip ? x + 12 : x - 2;
+                R(bx - 1, 16, 6, 18, OUT); R(bx, 17, 4, 16, '#b2302f'); R(bx, 17, 4, 1, '#d4524a');
+                R(x - 3, 28, 22, 7, OUT); R(x - 2, 29, 20, 5, '#c93a35'); R(x - 2, 29, 20, 1, '#e0605a');
+                R(x - 1, 35, 2, 6, '#3a2a26'); R(x + 14, 35, 2, 6, '#3a2a26');
+            };
+            chair(12, false); chair(64, true);
+            const sw = put('wren', 'sit', 20, 41);
+            const sg = put('geo', 'sit', 70, 41, { flip: true });
+            // books
+            const turnW = (t % 5) < 0.4, turnG = ((t + 2.5) % 5) < 0.4;
+            R(sw.x + 11, sw.y + 12, 5, 5, OUT); R(sw.x + 12, sw.y + 13, 3, 3, turnW ? '#f6f0e0' : '#4b7a6a');
+            R(sg.x - 2, sg.y + 12, 5, 5, OUT); R(sg.x - 1, sg.y + 13, 3, 3, turnG ? '#f6f0e0' : '#4b7a6a');
+            // coffee on the floor between them, and the morning
+            R(44, 37, 4, 4, '#f2eee6'); R(44, 37, 4, 1, '#6a4a32'); steam(45, 34, t);
+            if ((t % 8) > 6.5) bubble(36, 2, 'HA', { tail: 'left' });
+        } },
+
+        // Havana. The Malecón at sunset. A notebook. The same question over and over.
+        havana(t) {
+            sky(0, 44, ['#3b2f6a', '#7a3f78', '#c8586a', '#f08a5c', '#ffc27a']);
+            const sy = 30 + ((t * 0.6) % 14);
+            disc(132, Math.round(sy), 8, '#ffe3a0'); glow(132, Math.round(sy), 14, 'rgba(255,220,150,.3)');
+            R(0, 42, W, 18, '#2f5a78');
+            const o = Math.floor(t * 5) % 20;
+            for (let y = 44; y < 60; y += 3) for (let x = -20 + ((y * 5) % 20); x < W; x += 20) R(x + o, y, 6, 1, y < 50 ? '#f0a070' : '#4d7a98');
+            R(120, 44, 24, 1, '#ffd890');
+            // seawall
+            R(0, 60, W, 6, '#cfc3ad'); R(0, 60, W, 1, '#e6dccb'); for (let x = 0; x < W; x += 12) R(x, 61, 1, 5, '#b8ac96');
+            R(0, 66, W, 18, '#3c3a40'); for (let x = 6 - Math.floor(t * 4) % 16; x < W; x += 16) R(x, 75, 8, 1, '#d9cf9a');
+            // an old car going by
+            const cx = W + 40 - ((t * 22) % 300);
+            car(Math.round(cx), 64, '#4bb3a6', { flip: true, glass: '#1f2a3a' });
+            // Geo on the wall, notebook in his lap
+            const s = put('geo', 'sit', 60, 67);
+            R(s.x + 10, s.y + 11, 5, 3, OUT); R(s.x + 11, s.y + 12, 3, 1, '#f2eee2');
+            // a man down the wall with a guitar
+            mini(150, 48, '#e9e3d2', '#6e4128');
+            line(150, 55, 157, 52, '#8a5a32');
+            if (Math.floor(t * 2) % 2) note(160, 40 - Math.floor((t * 3) % 6), '#ffe3a0');
+            if ((t % 6) > 4) bubble(38, 10, 'DO I?', { tail: 'right' });
+        },
+
+        // SF, 2019. Walking an hour to the old office. Painted houses, hills, the bay at the end.
+        sfwalk(t) {
+            sky(0, 40, ['#9fb4c9', '#b5c5d4', '#cbd6df']);
+            // far skyline
+            const r = rng(77);
+            for (let x = 0; x < W; x += 7) { const h = 4 + Math.floor(r() * 16); R(x, 40 - h, 6, h, '#8495a8'); }
+            R(120, 8, 3, 32, '#8495a8'); R(119, 6, 5, 3, '#8495a8');
+            // fog drifting
+            for (let i = 0; i < 2; i++) { const fx = ((t * (5 + i * 3) + i * 120) % 320) - 100; for (let k = 0; k < 5; k++) D(fx + k * 3, 10 + i * 10 + k, 80 - k * 8, 2, 'rgba(240,244,248,.6)', k); }
+            // row of painted houses, scrolling
+            const cols = ['#e8a3b4', '#9cc7d8', '#f2d48a', '#b5d6a7', '#d7b6e0', '#f0b48a'];
+            const off = (t * 10) % 28;
+            for (let i = -1; i < 9; i++) {
+                const x = Math.round(i * 28 - off), c = cols[((i + Math.floor(t * 10 / 28)) % 6 + 6) % 6];
+                R(x, 30, 26, 36, OUT); R(x + 1, 31, 24, 35, c);
+                for (let k = 0; k < 13; k++) R(x + 13 - k, 22 + k, k * 2 + 1, 1, k === 0 ? OUT : c);
+                line(x, 31, x + 13, 21, OUT); line(x + 26, 31, x + 13, 21, OUT);
+                R(x + 4, 36, 6, 8, '#f6f2ea'); R(x + 5, 37, 4, 6, '#3c4a5e'); R(x + 16, 36, 6, 8, '#f6f2ea'); R(x + 17, 37, 4, 6, '#3c4a5e');
+                R(x + 10, 52, 6, 14, '#f6f2ea'); R(x + 11, 53, 4, 13, '#6b4a3a');
+                R(x + 2, 48, 22, 1, '#f6f2ea');
+            }
+            // sidewalk
+            R(0, 66, W, 18, '#a8a49b'); R(0, 66, W, 1, '#c2beb4');
+            for (let x = -Math.round(off); x < W; x += 14) R(x, 67, 1, 17, '#96928a');
+            // Geo walking, no jacket on his mind, hands in his pockets
+            const pose = Math.floor(t * 4) % 2 ? 'walk' : 'side';
+            put('geo', pose, 84, 80);
+            if ((t % 7) > 5) bubble(96, 40, '4TH & KING', {});
+        },
+
         // Just the beat.
         wave(t) {
             R(0, 0, W, H, '#15121c');
