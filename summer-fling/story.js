@@ -135,8 +135,8 @@ window.STORY = {
     blocks: [
         card('SUMMER FLING 2 SUMMER FLING', 'aka The Love Lockdown Chronicles'),
         cue('summerFling', `Press play. Let it ride under the next few scenes.`),
-        vo(`A summer fling is when I have my bull runs. I'm winning. I'm living my best life.`),
-        vo(`What happens after is the dump.`),
+        vo(`I don't know why I can't just be okay with a summer fling.`),
+        vo(`All of my summer flings got ruined because I couldn't stick to the summer fling contract. I wanted too much.`),
     ],
     next: 'china-basin',
 },
