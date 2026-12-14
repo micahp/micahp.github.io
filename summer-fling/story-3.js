@@ -179,7 +179,7 @@ Object.assign(window.STORY, {
         slug('INT. RENTAL CAR - I-10 EAST - DUSK'),
         gif('highway', `lane lines, wind turbines, the sun going down in the rearview.`),
         prose(`They fly into LA on Friday and rent the cheapest car on the lot. Josie drives the first half, because she grew up out here and knows how to merge on a California freeway, which is a different sport than merging in Texas. He DJs. She vetoes most of it.`),
-        prose(`It's good, the first two hours. It's the kind of good that's easy to forget about later, when you're telling the story and it needs a villain. They sing. They stop at a gas station in Banning and she buys every flavor of a chip she's never seen. She makes him take her picture next to a giant dinosaur on the side of the highway. She makes him take it again.`),
+        prose(`It's good, the first two hours. It's the kind of good that's easy to forget about later, when you're telling the story and it needs a villain. They sing. They stop for gas and she buys every flavor of a chip she's never seen.`),
         act(`Wind turbines outside Palm Springs, thousands of them, turning slowly in the last of the light. Josie has her feet on the dash.`),
         say('JOSIE', `Does she know you're out here with me?`),
         when(f => f.toldS || f.toldEarly, say('GEO', `She knows about you. She doesn't know about this.`)),

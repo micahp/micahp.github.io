@@ -68,7 +68,7 @@ window.START_STATE = {
 };
 
 window.ENDINGS = {
-    'end-good-ones':   { title: 'The Good Ones Go And The Bad Ones Stay', note: 'the true story' },
+    'end-good-ones':   { title: 'The Good Ones Go And The Bad Ones Stay', note: 'the one where the habits stay' },
     'end-ehyeah':      { title: 'Ehyeah', note: 'the one where you held on' },
     'end-run-away':    { title: 'Run Away From Austin', note: 'the one where you leave' },
     'end-not-in-one':  { title: 'How To Not Be In A Relationship', note: 'the one where nobody stays' },
