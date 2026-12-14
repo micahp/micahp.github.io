@@ -63,9 +63,9 @@ Object.assign(window.STORY, {
             `Yeah. That best summer of my life is worth chasing year round.`),
     ],
     choices: [
-        { label: `It was the city.`, hint: `Move here. Chase it year round.`, fx: { grind: 1 }, set: ['wasCity'], to: 'mission-bay' },
-        { label: `It was her.`, hint: `Say it. At least to yourself.`, fx: { honest: 1, open: 1 }, set: ['wasHer'], to: 'mission-bay' },
-        { label: `It was being twenty and not knowing anything yet.`, hint: `You can't chase that.`, fx: { honest: 1 }, set: ['wasTwenty'], to: 'mission-bay' },
+        { label: `It was the city.`, fx: { grind: 1 }, set: ['wasCity'], to: 'mission-bay' },
+        { label: `It was her.`, fx: { honest: 1, open: 1 }, set: ['wasHer'], to: 'mission-bay' },
+        { label: `It was being twenty and not knowing anything yet.`, fx: { honest: 1 }, set: ['wasTwenty'], to: 'mission-bay' },
     ],
 },
 
@@ -127,9 +127,9 @@ Object.assign(window.STORY, {
         vo(`Three years. A song. A hundred versions of this in my head. In every one of them I knew what to say.`),
     ],
     choices: [
-        { label: `Walk the other way. Send the flowers.`, hint: `"let's catch up. meet me at the playground at 6pm. -m"`, set: ['flowers'], to: 'playground' },
-        { label: `Walk over and say hi.`, hint: `Right now. No plan.`, set: ['saidHi'], to: 'say-hi' },
-        { label: `Do nothing. Fly home.`, hint: `Give her space.`, set: ['flewHome'], to: 'fly-home' },
+        { label: `Walk the other way. Send the flowers.`, set: ['flowers'], to: 'playground' },
+        { label: `Walk over and say hi.`, set: ['saidHi'], to: 'say-hi' },
+        { label: `Do nothing. Fly home.`, set: ['flewHome'], to: 'fly-home' },
     ],
 },
 

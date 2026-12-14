@@ -42,9 +42,9 @@ Object.assign(window.STORY, {
         vo(`I should apply to Dropbox. I wrote that down in January. I didn't know yet who else was going to be there.`),
     ],
     choices: [
-        { label: `Call Josie.`, hint: `She'll pick up. She always picks up.`, fx: { strings: 1 }, set: ['calledJ17'], to: 'rejection-2' },
-        { label: `Sit with it. Alone.`, hint: `Learn to be okay when nobody answers.`, fx: { grind: 1, honest: 1 }, set: ['satAlone'], to: 'rejection-2' },
-        { label: `Write it into a verse.`, hint: `Word is bond.`, fx: { open: 1 }, set: ['verse17'], to: 'rejection-2' },
+        { label: `Call Josie.`, fx: { strings: 1 }, set: ['calledJ17'], to: 'rejection-2' },
+        { label: `Sit with it. Alone.`, fx: { grind: 1, honest: 1 }, set: ['satAlone'], to: 'rejection-2' },
+        { label: `Write it into a verse.`, fx: { open: 1 }, set: ['verse17'], to: 'rejection-2' },
     ],
 },
 
@@ -84,8 +84,8 @@ Object.assign(window.STORY, {
             `It would be crazy if Wren and I both ended up as designers at Dropbox. I hope I get it haha.`),
     ],
     choices: [
-        { label: `Send it.`, hint: `Let the song say everything.`, fx: { open: 1, honest: 1 }, set: ['sentSong'], to: 'the-song-2' },
-        { label: `Don't. Let her find it if she wants to.`, hint: `Give her space.`, fx: { trust: 1 }, set: ['keptSong'], to: 'the-song-2' },
+        { label: `Send it.`, fx: { open: 1, honest: 1 }, set: ['sentSong'], to: 'the-song-2' },
+        { label: `Don't. Let her find it if she wants to.`, fx: { trust: 1 }, set: ['keptSong'], to: 'the-song-2' },
     ],
 },
 
@@ -158,9 +158,9 @@ Object.assign(window.STORY, {
         say('GEO', `Do I want Josie?`, `(writing)`),
     ],
     choices: [
-        { label: `"No."`, hint: `Write it down. See how it looks.`, fx: {}, set: ['cubaNo'], to: 'cuba-q2' },
-        { label: `"Kind of."`, hint: `Honest.`, fx: { honest: 1 }, set: ['cubaKind'], to: 'cuba-q2' },
-        { label: `"It hurts, so yes."`, hint: `Is that the same thing?`, fx: { strings: 1 }, set: ['cubaYes'], to: 'cuba-q2' },
+        { label: `"No."`, fx: {}, set: ['cubaNo'], to: 'cuba-q2' },
+        { label: `"Kind of."`, fx: { honest: 1 }, set: ['cubaKind'], to: 'cuba-q2' },
+        { label: `"It hurts, so yes."`, fx: { strings: 1 }, set: ['cubaYes'], to: 'cuba-q2' },
     ],
 },
 
@@ -181,8 +181,8 @@ Object.assign(window.STORY, {
         vo(`What happened in that last year? Wren dumped me because of Josie. So what's the difference?`),
     ],
     choices: [
-        { label: `Text Josie: "come over when I'm back."`, hint: `You know what she'll say.`, fx: { strings: 2 }, set: ['cubaTexted'], to: 'goals-wall' },
-        { label: `Put the notebook away. Watch the sun go down.`, hint: `Find solace internally.`, fx: { grind: 1, honest: 1 }, set: ['cubaSun'], to: 'goals-wall' },
+        { label: `Text Josie: "come over when I'm back."`, fx: { strings: 2 }, set: ['cubaTexted'], to: 'goals-wall' },
+        { label: `Put the notebook away. Watch the sun go down.`, fx: { grind: 1, honest: 1 }, set: ['cubaSun'], to: 'goals-wall' },
     ],
 },
 
@@ -250,8 +250,8 @@ Object.assign(window.STORY, {
             `I am ready to move on. I really want to get back with Wren.`),
     ],
     choices: [
-        { label: `"It's over." Say it yourself this time.`, hint: `Don't make your mom do it.`, fx: { honest: 2, strings: -1 }, set: ['saidOver'], to: 'contract' },
-        { label: `"I don't know." Leave it there.`, hint: `You want her in your life.`, fx: { strings: 1 }, set: ['idk18'], to: 'contract' },
+        { label: `"It's over." Say it yourself this time.`, fx: { honest: 2, strings: -1 }, set: ['saidOver'], to: 'contract' },
+        { label: `"I don't know." Leave it there.`, fx: { strings: 1 }, set: ['idk18'], to: 'contract' },
     ],
 },
 
@@ -295,9 +295,9 @@ Object.assign(window.STORY, {
             `I want to catch up with people and see what they're doing.`),
     ],
     choices: [
-        { label: `Let it be over. Wish her well.`, hint: `She was on your side, a long time.`, fx: { honest: 1, strings: -2 }, set: ['wishedWell'], to: 'four-years-2' },
-        { label: `Block her. Clean break.`, hint: `Look away. Don't look in her eye now.`, fx: { strings: -2, open: -1 }, set: ['blocked'], to: 'four-years-2' },
-        { label: `Text her one last time.`, hint: `You always have one more night in you.`, fx: { strings: 1 }, set: ['lastText'], to: 'four-years-2' },
+        { label: `Let it be over. Wish her well.`, fx: { honest: 1, strings: -2 }, set: ['wishedWell'], to: 'four-years-2' },
+        { label: `Block her. Clean break.`, fx: { strings: -2, open: -1 }, set: ['blocked'], to: 'four-years-2' },
+        { label: `Text her one last time.`, fx: { strings: 1 }, set: ['lastText'], to: 'four-years-2' },
     ],
 },
 

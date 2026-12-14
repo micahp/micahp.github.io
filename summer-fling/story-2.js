@@ -62,8 +62,8 @@ Object.assign(window.STORY, {
     ],
     choices: [
         { if: f => f.toldEarly, label: `Finish your tea. Text Wren.`, to: 's-arrives' },
-        { if: f => !f.toldEarly, label: `Take Daniel's advice. Say nothing.`, hint: `He's usually right about design. Maybe he's right about this.`, fx: { honest: -1 }, set: ['listenedJay'], to: 's-arrives' },
-        { if: f => !f.toldEarly, label: `Call Wren tonight. Tell her.`, hint: `Honesty is one of your three core values.`, fx: { honest: 2, trust: 1 }, set: ['toldEarly'], to: 'tell-k-night' },
+        { if: f => !f.toldEarly, label: `Take Daniel's advice. Say nothing.`, fx: { honest: -1 }, set: ['listenedJay'], to: 's-arrives' },
+        { if: f => !f.toldEarly, label: `Call Wren tonight. Tell her.`, fx: { honest: 2, trust: 1 }, set: ['toldEarly'], to: 'tell-k-night' },
     ],
 },
 
@@ -106,9 +106,9 @@ Object.assign(window.STORY, {
         act(`He turns it face down. Josie notices. Josie notices everything.`),
     ],
     choices: [
-        { label: `Tell Wren a "friend from home" is in town.`, hint: `Half true. Which means half not.`, set: ['halfTruth'], to: 's-night' },
-        { label: `Go dark on Wren for the weekend.`, hint: `Deal with it Monday.`, fx: { trust: -1, honest: -1 }, set: ['wentDark'], to: 's-night' },
-        { label: `Tell Josie about Wren. Right there in the lobby.`, hint: `Somebody should know everything.`, fx: { honest: 1, strings: -1 }, set: ['toldS'], to: 's-night' },
+        { label: `Tell Wren a "friend from home" is in town.`, set: ['halfTruth'], to: 's-night' },
+        { label: `Go dark on Wren for the weekend.`, fx: { trust: -1, honest: -1 }, set: ['wentDark'], to: 's-night' },
+        { label: `Tell Josie about Wren. Right there in the lobby.`, fx: { honest: 1, strings: -1 }, set: ['toldS'], to: 's-night' },
     ],
 },
 
@@ -123,9 +123,9 @@ Object.assign(window.STORY, {
         vo(`And I know she'd support me not smoking if I told her that's what I want. She's in the business of helping people do what they want to do. Whatever it is.`),
     ],
     choices: [
-        { label: `Stay in. Smoke. The whole thing.`, hint: `It's easy. It's always easy.`, fx: { strings: 1, grind: -1 }, set: ['stayedIn'], to: 's-weekend' },
-        { label: `"I have to work on my project tonight."`, hint: `You are your own man. Act like it.`, fx: { grind: 1, strings: -1 }, set: ['choseWork'], to: 's-weekend' },
-        { label: `Watch the movie with her. Don't smoke.`, hint: `Be in the moment without the thing that takes you out of it.`, fx: { grind: 1, open: 1 }, set: ['sober'], to: 's-weekend' },
+        { label: `Stay in. Smoke. The whole thing.`, fx: { strings: 1, grind: -1 }, set: ['stayedIn'], to: 's-weekend' },
+        { label: `"I have to work on my project tonight."`, fx: { grind: 1, strings: -1 }, set: ['choseWork'], to: 's-weekend' },
+        { label: `Watch the movie with her. Don't smoke.`, fx: { grind: 1, open: 1 }, set: ['sober'], to: 's-weekend' },
     ],
 },
 
@@ -175,8 +175,8 @@ Object.assign(window.STORY, {
         say('JOSIE', `Probably.`, `(beat)`),
     ],
     choices: [
-        { label: `"Let's do it."`, hint: `One last hoorah. It's Donald Glover.`, set: ['wentJT'], to: 'josie-leaves' },
-        { label: `"I don't think I should."`, hint: `Let it end here.`, fx: { strings: -1, trust: 1 }, set: ['skippedJT'], to: 'josie-leaves' },
+        { label: `"Let's do it."`, set: ['wentJT'], to: 'josie-leaves' },
+        { label: `"I don't think I should."`, fx: { strings: -1, trust: 1 }, set: ['skippedJT'], to: 'josie-leaves' },
     ],
 },
 
@@ -239,9 +239,9 @@ Object.assign(window.STORY, {
         act(`At some point they say something about giving him a second chance. Later he won't remember what it was about. Just that they said it, and that the sun was out.`),
     ],
     choices: [
-        { label: `Thank them. Mean it.`, hint: `Say it in front of her family.`, fx: { open: 1, trust: 1 }, set: ['claimedK'], to: 'goodbye-k' },
-        { label: `Laugh it off.`, hint: `When in doubt, do a bit.`, fx: { open: -1 }, set: ['dinnerBit'], to: 'goodbye-k' },
-        { label: `Just take it all in.`, hint: `The sun, the street, all of it.`, to: 'goodbye-k' },
+        { label: `Thank them. Mean it.`, fx: { open: 1, trust: 1 }, set: ['claimedK'], to: 'goodbye-k' },
+        { label: `Laugh it off.`, fx: { open: -1 }, set: ['dinnerBit'], to: 'goodbye-k' },
+        { label: `Just take it all in.`, to: 'goodbye-k' },
     ],
 },
 
@@ -285,9 +285,9 @@ Object.assign(window.STORY, {
         prose(`There were four interns on the team. Three of them got offers. He'll do that math a lot over the next year. He'll do it in the shower and on runs and in interviews at other companies. Four. Three. Him.`),
     ],
     choices: [
-        { label: `Thank them. Ask what to work on.`, hint: `Use it as a springboard.`, fx: { grind: 1, open: 1 }, set: ['tookFeedback'], to: 'return-offer-2' },
-        { label: `Say "no worries" and leave.`, hint: `Stoic. Always stoic.`, fx: { open: -1 }, set: ['bottledOffer'], to: 'return-offer-2' },
-        { label: `Go to the stairwell and call Wren.`, hint: `You promised: if it gets bad, tell her.`, fx: { open: 1, trust: 1, honest: 1 }, set: ['stairwellK'], to: 'return-offer-2' },
+        { label: `Thank them. Ask what to work on.`, fx: { grind: 1, open: 1 }, set: ['tookFeedback'], to: 'return-offer-2' },
+        { label: `Say "no worries" and leave.`, fx: { open: -1 }, set: ['bottledOffer'], to: 'return-offer-2' },
+        { label: `Go to the stairwell and call Wren.`, fx: { open: 1, trust: 1, honest: 1 }, set: ['stairwellK'], to: 'return-offer-2' },
     ],
 },
 

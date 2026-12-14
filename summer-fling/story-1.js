@@ -31,9 +31,9 @@ Object.assign(window.STORY, {
         prose(`He knows the right answer. He's known it since March. He wrote it down once, in the notes app, under a list of things he wants out of his junior year: be honest. Love, honesty, and excellence are the three values he says he lives by, and he says them a lot, and he believes them every time he says them.`),
     ],
     choices: [
-        { label: `"Don't wait on me."`, hint: `Honest. It hurts now instead of later.`, fx: { honest: 1 }, set: ['saidNo'], to: 'cold-open-no' },
-        { label: `"We stay open. Same as always."`, hint: `Sounds honest. Works like a loophole.`, fx: { strings: 1 }, set: ['saidOpen'], to: 'cold-open-open' },
-        { label: `"...Yeah. Wait for me."`, hint: `Easy to say. Harder to mean.`, fx: { strings: 2, honest: -1 }, set: ['saidYes'], to: 'cold-open-yes' },
+        { label: `"Don't wait on me."`, fx: { honest: 1 }, set: ['saidNo'], to: 'cold-open-no' },
+        { label: `"We stay open. Same as always."`, fx: { strings: 1 }, set: ['saidOpen'], to: 'cold-open-open' },
+        { label: `"...Yeah. Wait for me."`, fx: { strings: 2, honest: -1 }, set: ['saidYes'], to: 'cold-open-yes' },
     ],
 },
 
@@ -129,9 +129,9 @@ Object.assign(window.STORY, {
         cue('whatDoYouSay', `Two flights left. Say something.`),
     ],
     choices: [
-        { label: `Ask what's in the notebook.`, hint: `That's the thing to grab onto.`, fx: { open: 1 }, set: ['askedBook'], to: 'stairs-2' },
-        { label: `Say something about the all hands.`, hint: `Safe. Everybody was just there.`, set: ['smallTalk'], to: 'stairs-2' },
-        { label: `Do a British accent.`, hint: `Commit to the bit.`, set: ['accent'], to: 'stairs-2' },
+        { label: `Ask what's in the notebook.`, fx: { open: 1 }, set: ['askedBook'], to: 'stairs-2' },
+        { label: `Say something about the all hands.`, set: ['smallTalk'], to: 'stairs-2' },
+        { label: `Do a British accent.`, set: ['accent'], to: 'stairs-2' },
     ],
 },
 
@@ -217,9 +217,9 @@ Object.assign(window.STORY, {
         act(`It's 4:45. He hasn't touched the to-do list all week.`),
     ],
     choices: [
-        { label: `Ask the engineer next to you for help.`, hint: `You hate asking. Ask anyway.`, fx: { grind: 1, open: 1 }, set: ['askedHelp'], to: 'first-weeks-2' },
-        { label: `Stay late and grind it out alone.`, hint: `Sacrifice sleep. Get it done.`, fx: { grind: 2, trust: -1 }, set: ['grindedAlone'], to: 'first-weeks-2' },
-        { label: `Go to the game.`, hint: `She already got you a ticket.`, fx: { open: 1, trust: 1, grind: -1 }, set: ['ballgame'], to: 'first-weeks-2' },
+        { label: `Ask the engineer next to you for help.`, fx: { grind: 1, open: 1 }, set: ['askedHelp'], to: 'first-weeks-2' },
+        { label: `Stay late and grind it out alone.`, fx: { grind: 2, trust: -1 }, set: ['grindedAlone'], to: 'first-weeks-2' },
+        { label: `Go to the game.`, fx: { open: 1, trust: 1, grind: -1 }, set: ['ballgame'], to: 'first-weeks-2' },
     ],
 },
 
@@ -271,9 +271,9 @@ Object.assign(window.STORY, {
         act(`Someone hands him headphones. He can't hear anything until he picks.`),
     ],
     choices: [
-        { label: `Red. Hip hop instrumentals.`, hint: `The stuff that keeps you awake, alert, alive.`, fx: { open: 1 }, set: ['discoRed'], to: 'santa-cruz-2' },
-        { label: `Green. Somebody freestyling over a loop.`, hint: `The part of you that's been quiet for years.`, fx: { open: 1, grind: 1 }, set: ['flows'], to: 'santa-cruz-2' },
-        { label: `Take the headphones off and watch.`, hint: `You're not really here. You're writing about it.`, fx: { open: -1 }, set: ['watcher'], to: 'santa-cruz-2' },
+        { label: `Red. Hip hop instrumentals.`, fx: { open: 1 }, set: ['discoRed'], to: 'santa-cruz-2' },
+        { label: `Green. Somebody freestyling over a loop.`, fx: { open: 1, grind: 1 }, set: ['flows'], to: 'santa-cruz-2' },
+        { label: `Take the headphones off and watch.`, fx: { open: -1 }, set: ['watcher'], to: 'santa-cruz-2' },
     ],
 },
 
@@ -373,8 +373,8 @@ Object.assign(window.STORY, {
         prose(`He's not a crier. That's what he'd tell you. Stoic, he'd say, like it was a skill. His friends in Austin would back him up.`),
     ],
     choices: [
-        { label: `"I don't really cry."`, hint: `Stoic. True-ish. Safe.`, fx: { open: -1 }, to: 'picnic-2' },
-        { label: `Tell her the real answer.`, hint: `She wants you to be more emotional. Try it.`, fx: { open: 1 }, set: ['cried'], to: 'picnic-2' },
+        { label: `"I don't really cry."`, fx: { open: -1 }, to: 'picnic-2' },
+        { label: `Tell her the real answer.`, fx: { open: 1 }, set: ['cried'], to: 'picnic-2' },
     ],
 },
 
@@ -397,9 +397,9 @@ Object.assign(window.STORY, {
         prose(`He thinks about a kitchen in Austin. A pan of brownies with the foil pressed down all the way around the edges.`),
     ],
     choices: [
-        { label: `Change the subject. Eat a miracle berry.`, hint: `Not today.`, fx: { open: -1 }, to: 'mberry' },
-        { label: `Talk about family instead.`, hint: `Honest, just not about that.`, fx: { open: 1 }, to: 'mberry' },
-        { label: `"There's somebody back home. It's complicated."`, hint: `Tell her now, before it matters more.`, fx: { honest: 2, trust: 1, open: 1 }, set: ['toldEarly'], to: 'picnic-told' },
+        { label: `Change the subject. Eat a miracle berry.`, fx: { open: -1 }, to: 'mberry' },
+        { label: `Talk about family instead.`, fx: { open: 1 }, to: 'mberry' },
+        { label: `"There's somebody back home. It's complicated."`, fx: { honest: 2, trust: 1, open: 1 }, set: ['toldEarly'], to: 'picnic-told' },
     ],
 },
 

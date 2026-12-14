@@ -259,7 +259,6 @@
             footer.innerHTML = `<p class="decide">WHAT DO YOU DO?</p><div class="choices">${options.map(({ c, i }) => `
                 <button class="choice" type="button" data-i="${i}">
                     <span class="choice-label">${esc(c.label)}</span>
-                    ${c.hint ? `<span class="choice-hint">${esc(c.hint)}</span>` : ''}
                 </button>`).join('')}</div>`;
             footer.querySelectorAll('.choice').forEach((btn) => btn.addEventListener('click', () => choose(entry, Number(btn.dataset.i))));
         } else if (node.credits) {

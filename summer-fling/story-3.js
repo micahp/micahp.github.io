@@ -59,9 +59,9 @@ Object.assign(window.STORY, {
         vo(`I'm glad she still wants to be my friend. I'm sad that I've hurt her. But I know what's best for me.`),
     ],
     choices: [
-        { label: `End the arrangement. Just friends now.`, hint: `For Wren. For your list. For you.`, fx: { honest: 1, strings: -1, grind: 1 }, set: ['footDown'], to: 'austin-s-2' },
-        { label: `"One more night."`, hint: `You've said that before.`, fx: { strings: 2, grind: -1 }, set: ['oneMore'], to: 'austin-s-2' },
-        { label: `Tell her what you want this semester.`, hint: `The list. Out loud.`, fx: { honest: 1, open: 1, grind: 1 }, set: ['toldPlan'], to: 'austin-s-2' },
+        { label: `End the arrangement. Just friends now.`, fx: { honest: 1, strings: -1, grind: 1 }, set: ['footDown'], to: 'austin-s-2' },
+        { label: `"One more night."`, fx: { strings: 2, grind: -1 }, set: ['oneMore'], to: 'austin-s-2' },
+        { label: `Tell her what you want this semester.`, fx: { honest: 1, open: 1, grind: 1 }, set: ['toldPlan'], to: 'austin-s-2' },
     ],
 },
 
@@ -105,8 +105,8 @@ Object.assign(window.STORY, {
         vo(`She doesn't know about after. After Josie and I ended the open thing, we were still friends with benefits. Wren has no idea.`),
     ],
     choices: [
-        { label: `Tell her. All of it.`, hint: `It's going to hurt her. It's the truth.`, fx: { honest: 2, trust: -1, open: 1 }, set: ['toldFwb'], to: 'tell-wren-2' },
-        { label: `Don't. It's over now anyway.`, hint: `Is it?`, fx: { honest: -2 }, set: ['hidFwb'], to: 'tell-wren-2' },
+        { label: `Tell her. All of it.`, fx: { honest: 2, trust: -1, open: 1 }, set: ['toldFwb'], to: 'tell-wren-2' },
+        { label: `Don't. It's over now anyway.`, fx: { honest: -2 }, set: ['hidFwb'], to: 'tell-wren-2' },
     ],
 },
 
@@ -145,8 +145,8 @@ Object.assign(window.STORY, {
             `I am realizing how easy it is to write 300 words. But 30,000 words, holy cow. I can't even imagine.`),
     ],
     choices: [
-        { label: `Change it: "love, honesty, get shit done."`, hint: `Strict schedule. Design portfolio. Interview prep every day.`, fx: { grind: 2, strings: -1 }, set: ['newValues'], to: 'prosecco-2' },
-        { label: `Keep it: "love, honesty, excellence."`, hint: `Don't let one no rewrite who you are.`, fx: { honest: 1, open: 1 }, set: ['oldValues'], to: 'prosecco-2' },
+        { label: `Change it: "love, honesty, get shit done."`, fx: { grind: 2, strings: -1 }, set: ['newValues'], to: 'prosecco-2' },
+        { label: `Keep it: "love, honesty, excellence."`, fx: { honest: 1, open: 1 }, set: ['oldValues'], to: 'prosecco-2' },
     ],
 },
 
@@ -191,8 +191,8 @@ Object.assign(window.STORY, {
         prose(`It's the most generous thing anybody does in this whole story, and it's Josie who does it, and he'll forget that for years.`),
     ],
     choices: [
-        { label: `Pull over and call Wren. Right now.`, hint: `She's going to be pissed.`, fx: { honest: 2 }, set: ['calledK'], to: 'the-call' },
-        { label: `"I'll tell her when I get back."`, hint: `You won't.`, fx: { honest: -1 }, set: ['hidTrip'], to: 'concert' },
+        { label: `Pull over and call Wren. Right now.`, fx: { honest: 2 }, set: ['calledK'], to: 'the-call' },
+        { label: `"I'll tell her when I get back."`, fx: { honest: -1 }, set: ['hidTrip'], to: 'concert' },
     ],
 },
 
@@ -284,9 +284,9 @@ Object.assign(window.STORY, {
         act(`He's tired. He's behind on a problem set. His phone rings. It's Wren, on time, the way she's always on time.`),
     ],
     choices: [
-        { label: `Pick up. Be there.`, hint: `She made time. Make time.`, fx: { trust: 1, open: 1 }, set: ['pickedUp'], to: 'long-distance-2' },
-        { label: `Pick up and say you don't feel like talking.`, hint: `It's honest. It's also something else.`, fx: { trust: -2, honest: 1 }, set: ['noTalk'], to: 'long-distance-2' },
-        { label: `Let it ring. Text "sorry, asleep."`, hint: `Easier.`, fx: { trust: -1, honest: -1 }, set: ['letRing'], to: 'long-distance-2' },
+        { label: `Pick up. Be there.`, fx: { trust: 1, open: 1 }, set: ['pickedUp'], to: 'long-distance-2' },
+        { label: `Pick up and say you don't feel like talking.`, fx: { trust: -2, honest: 1 }, set: ['noTalk'], to: 'long-distance-2' },
+        { label: `Let it ring. Text "sorry, asleep."`, fx: { trust: -1, honest: -1 }, set: ['letRing'], to: 'long-distance-2' },
     ],
 },
 
@@ -324,9 +324,9 @@ Object.assign(window.STORY, {
         when(f => f.flows, act(`He thinks about the green channel at the boardwalk. A voice in his headphones rapping over a loop. He wants to be that voice.`)),
     ],
     choices: [
-        { label: `Freestyle. Right now. Record it.`, hint: `The words are already there.`, fx: { open: 1 }, set: ['flowsNow'], to: 'the-get-down-2' },
-        { label: `Close the laptop. Do algorithms.`, hint: `Interview prep is the most productive thing you can do.`, fx: { grind: 2 }, set: ['studied'], to: 'the-get-down-2' },
-        { label: `Text Josie.`, hint: `It's 1 AM. You know what she'll say.`, fx: { strings: 1, grind: -1 }, set: ['textedS'], to: 'the-get-down-2' },
+        { label: `Freestyle. Right now. Record it.`, fx: { open: 1 }, set: ['flowsNow'], to: 'the-get-down-2' },
+        { label: `Close the laptop. Do algorithms.`, fx: { grind: 2 }, set: ['studied'], to: 'the-get-down-2' },
+        { label: `Text Josie.`, fx: { strings: 1, grind: -1 }, set: ['textedS'], to: 'the-get-down-2' },
     ],
 },
 
@@ -361,9 +361,9 @@ Object.assign(window.STORY, {
         act(`She kisses him.`),
     ],
     choices: [
-        { label: `Kiss her back.`, hint: `You can't say no. You never could.`, fx: { strings: 2, trust: -2 }, set: ['kissed'], to: 'sick' },
-        { label: `Pull away. "I can't."`, hint: `True. Still hurts.`, fx: { honest: 1, strings: -1 }, set: ['pulledAway'], to: 'sick' },
-        { label: `Go out to the porch and call Wren.`, hint: `You promised: if it gets bad, tell her.`, fx: { honest: 1, open: 1, trust: 1 }, set: ['porchCall'], to: 'sick' },
+        { label: `Kiss her back.`, fx: { strings: 2, trust: -2 }, set: ['kissed'], to: 'sick' },
+        { label: `Pull away. "I can't."`, fx: { honest: 1, strings: -1 }, set: ['pulledAway'], to: 'sick' },
+        { label: `Go out to the porch and call Wren.`, fx: { honest: 1, open: 1, trust: 1 }, set: ['porchCall'], to: 'sick' },
     ],
 },
 
