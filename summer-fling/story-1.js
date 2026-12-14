@@ -61,7 +61,6 @@ Object.assign(window.STORY, {
         say('JOSIE', `Okay. But you tell me things. That's the rule. I don't want to be finding stuff out and wondering what I did.`),
         say('GEO', `Yeah. For sure.`),
         prose(`He means it the way you mean something you haven't been tested on yet.`),
-        vo(`"Open" was the word we used so we didn't have to pick a better one.`),
         act(`She hops off the counter and starts taping a box he gave up on.`),
         cut('SMASH CUT TO:'),
     ],
@@ -75,7 +74,7 @@ Object.assign(window.STORY, {
         say('JOSIE', `Okay. I'm holding you to that.`),
         act(`She hugs him from behind while he's still sitting on the suitcase. He puts his hand on her arm.`),
         prose(`It was easy to say. It was easier than the truth, which was that he didn't know, and he didn't want to find out tonight, with the brownies right there and her looking at him like that.`),
-        vo(`I said it because it was easier than the truth. Which is kind of the whole story.`),
+        vo(`I said it because it was easier than the truth.`),
         cut('SMASH CUT TO:'),
     ],
     next: 'title',
@@ -84,7 +83,7 @@ Object.assign(window.STORY, {
 'title': {
     blocks: [
         card('SUMMER FLING 2 SUMMER FLING', 'aka The Love Lockdown Chronicles'),
-        cue('summerFling', `Press play. Let it ride under the next few scenes.`),
+        cue('summerFling'),
         vo(`I don't know why I can't just be okay with a summer fling.`),
         vo(`All of my summer flings got ruined because I couldn't stick to the summer fling contract. I wanted too much.`),
     ],
@@ -126,7 +125,7 @@ Object.assign(window.STORY, {
         prose(`The all hands lets out on Friday afternoon and the whole company tries to get back upstairs at the same time. The elevators are hopeless. He takes the stairs, with everybody else who had the same idea.`),
         prose(`Somewhere around the second landing he ends up next to a girl he's seen at lunch with the design interns. She has a notebook under her arm, and she's taking the stairs the way people do when they've decided the stairs are exercise.`),
         act(`WREN. A design intern. She talks like every California girl he's ever seen on TV, a little up at the end of everything, but you can tell in about a minute that she was never one of the mean ones. She plans things. She thinks before she answers. When she asks you something she actually wants to know.`),
-        cue('whatDoYouSay', `Two flights left. Say something.`),
+        cue('whatDoYouSay'),
     ],
     choices: [
         { label: `Ask what's in the notebook.`, fx: { open: 1 }, set: ['askedBook'], to: 'stairs-2' },
@@ -331,7 +330,7 @@ Object.assign(window.STORY, {
     blocks: [
         card('CHAPTER 3', '36 Questions'),
         slug('INT. WHOLE FOODS - SATURDAY MORNING'),
-        cue('littleBag', `Honeymoon phase. Turn it up.`),
+        cue('littleBag'),
         gif('aisle', `fluorescent lights. a cart with one bad wheel.`),
         prose(`They cook breakfast at her place first, eggs and something she calls a frittata that is mostly eggs. Then Whole Foods, for the picnic. For some reason they're both doing British accents. Neither of them is good at it. They do it the whole time anyway, through the deli and produce and checkout, and the cashier plays along, which makes it worse.`),
         say('WREN', `Two turkey pesto sandwiches, please. For the picnic.`, `(British)`),
@@ -352,7 +351,7 @@ Object.assign(window.STORY, {
     blocks: [
         slug('EXT. DOLORES PARK - LATE AFTERNOON'),
         gif('picnic', `grass, a blanket, the J-Church going by behind the palms.`),
-        cue('thirtySix', `The song this scene is named after.`),
+        cue('thirtySix'),
         prose(`Dolores Park on a Saturday is half the city on a hill. Dogs, speakers, somebody selling something out of a cooler. They find a spot near the top where you can see downtown, and the J-Church train goes by behind them every few minutes, ringing its bell.`),
         act(`A blanket. Two copies of the same book. Sandwiches. Lemons. The dry wine. A printout she brought from the New York Times: THE 36 QUESTIONS THAT LEAD TO LOVE.`),
         say('WREN', `So there was this study. You ask each other 36 questions, they get more personal as you go, three sets of twelve, and at the end you look each other in the eyes for four minutes. No talking.`),
@@ -469,7 +468,7 @@ Object.assign(window.STORY, {
     blocks: [
         card('INTERMISSION I', ''),
         gif('wave', `just the beat.`),
-        cue('inst27', `Let it play out, or don't. Nobody's grading you.`),
+        cue('inst27'),
     ],
     next: 'august',
 },

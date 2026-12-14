@@ -331,7 +331,7 @@ Object.assign(window.STORY, {
         slug('INT. PLANE - SFO TO AUS'),
         act(`Window seat. He takes the book out. Her underlines are in his head, so he reads it like he's reading her copy.`),
         act(`The bay goes by underneath, and then the brown hills, and then nothing but clouds.`),
-        vo(`When you've run around a city with somebody, everything reminds you of them. I didn't know that yet. I was about to find out.`),
+        vo(`When you've run around a city with somebody, everything reminds you of them.`),
     ],
     next: 'int-2',
 },
@@ -341,7 +341,7 @@ Object.assign(window.STORY, {
     blocks: [
         card('INTERMISSION II', ''),
         gif('wave', `cellos.`),
-        cue('inst28', `What it feels like to leave a city.`),
+        cue('inst28'),
     ],
     next: 'austin',
 },
