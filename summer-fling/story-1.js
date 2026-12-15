@@ -181,7 +181,7 @@ Object.assign(window.STORY, {
         say('WREN', `This one. Two copies. Each of us gets our own.`),
         say('GEO', `Why not just share one?`),
         say('WREN', `Because then we have to be in the same place to read it. This way we can read the same page at the same time, wherever.`),
-        prose(`He buys both. She lets him.`),
+        prose(`They each get a copy.`),
         slug('INT. PINTEREST - THE RED CHAIRS - MORNINGS'),
         gif('redchairs', `two red chairs. two copies of the same book. the floor still empty.`),
         prose(`After that they read it in the mornings, before work. They both get to the office early and sit in the red chairs by the window, two copies of the same book, not talking much. Every so often one of them reads a line out loud. Sometimes she underlines something and turns the book around to show him. People walk past with coffee on their way to stand-ups and look at them like they're a little strange, and they are.`),
