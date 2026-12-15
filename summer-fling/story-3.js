@@ -176,7 +176,7 @@ Object.assign(window.STORY, {
     blocks: [
         slug('INT. RENTAL CAR - I-10 EAST - DUSK'),
         gif('highway', `lane lines, wind turbines, the sun going down in the rearview.`),
-        prose(`They fly into LA on Friday and rent the cheapest car on the lot. Josie drives the first half. He DJs.`),
+        prose(`They fly into LA on Friday and rent the cheapest car on the lot. Josie drives the first half. She grew up in California, before her family moved to Texas. She knows these freeways. He DJs.`),
         prose(`The first two hours are good. They sing. They stop for gas and she buys every flavor of a chip she's never seen.`),
         act(`Wind turbines outside Palm Springs, thousands of them, turning slowly in the last of the light. Josie has her feet on the dash.`),
         say('JOSIE', `Does she know you're out here with me?`),
